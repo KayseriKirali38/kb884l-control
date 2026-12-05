@@ -48,6 +48,10 @@ The app only sends packets the official **KB884L Pro driver 1.0.0.1** sends. The
 
 This repository contains no Havit code or files.
 
+## License
+
+[MIT](LICENSE)
+
 ## Disclaimer
 
 This is an unofficial project, not affiliated with or endorsed by Havit. Use it at your own risk.
